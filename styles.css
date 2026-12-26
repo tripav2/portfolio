@@ -54,7 +54,7 @@ img{max-width:100%}
 .timeline-dot{display:none}
 .timeline-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
 .org-head{display:flex;align-items:center;gap:16px;margin-bottom:14px}
-.logo-chip{background:#fff;border-radius:10px;width:150px;height:52px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.logo-chip{background:#fff;border-radius:10px;overflow:hidden;width:150px;height:52px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .logo-chip img{max-height:40px;max-width:130px;width:auto;object-fit:contain;display:block}
 .logo-chip-sm{width:56px;height:56px}
 .logo-chip-sm img{height:40px;width:40px;object-fit:contain;border-radius:8px}
